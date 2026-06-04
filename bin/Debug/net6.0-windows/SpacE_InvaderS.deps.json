@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "SpacE_InvaderS/1.0.0": {
+        "runtime": {
+          "SpacE_InvaderS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SpacE_InvaderS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
